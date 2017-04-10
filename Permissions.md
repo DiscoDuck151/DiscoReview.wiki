@@ -1,5 +1,5 @@
 # Welcome to the permissions portion of the plugin!
-PERMISSIONS:
+**PERMISSIONS:**
 * review.review: Allows access to /build /build help /build submit /build cancel /build status
 * review.alert: Allows admins to see when a player submits a plot or asks for support
 * review.goto: Allows access to /build goto
