@@ -1,5 +1,5 @@
 # Welcome to the commands portion of the plugin!
-COMMANDS:
+**COMMANDS:**
 * /build: Base command for the plugin
 * /build help: Displays all the available commands for the plugin
 * /build list: Messages the player a choice of different lists they can see in game
