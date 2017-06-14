@@ -13,3 +13,4 @@
 * /build decline [playername]: Declines a player's submitted plot
 * /build accept [playername]: Accepts a player's submitted plot
 * /build new: Wipes out all of the lists of players' data and restores build permissions to players 
+* /build world: Adds a world that players can submit builds in
