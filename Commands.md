@@ -12,5 +12,5 @@
 * /build goto [playername]: Teleports you to the players' submit location
 * /build decline [playername]: Declines a player's submitted plot
 * /build accept [playername]: Accepts a player's submitted plot
-* /build new: Wipes out all of the lists of players' data and restores build permissions to players 
+* /build new: Wipes out all of the lists of players' data, deletes submitted plots and restores build permissions to players 
 * /build world: Adds a world that players can submit builds in
